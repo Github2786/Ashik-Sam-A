@@ -18,7 +18,17 @@
 </p>
 
 ---
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/akhil-p-vijayan/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://www.youtube.com/@growcodecoding/videos">
+    <img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=flat-square&logo=youtube&logoColor=white"/>
+  </a>
+  <a href="mailto:akhilpv88.apg@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 ## 🚀 Executive Profile
 
 Highly resourceful and innovation-driven **Software Development Manager** and **Full-Stack Architect** with over 8 years of robust experience spearheading web, mobile, and enterprise infrastructure projects. 
