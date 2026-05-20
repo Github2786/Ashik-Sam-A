@@ -8,85 +8,89 @@
   <a href="mailto:ashiksam123@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
-  <a href="tel:+919074071153">
-    <img src="https://img.shields.io/badge/Phone-Build_Inquiry-4CAF50?style=flat-square&logo=whatsapp&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <strong>📍 Palakkad, Kerala, India</strong>
 </p>
 
 ---
 
-## 🚀 Executive Profile
+## Professional Profile
 
-Highly resourceful and innovation-driven **Software Development Manager** and **Full-Stack Architect** with over 8.5 years of robust professional experience spearheading web, mobile, and enterprise infrastructure design.
+Highly resourceful, flexible, and innovation-driven **Software Development Manager** and **Full-Stack Architect** with over 8.5 years of robust professional experience spearheading web, mobile, and enterprise project management.
 
-* **Dual Engine Expertise:** Unique capability to combine deep technical engineering (Vue.js, Next.js, Flutter, Node.js) with analytical, data-driven digital marketing architectures (SEO, SEM, behavioral funnel optimization) to build high-converting, scalable digital products.
-* **Leadership & Strategy:** Extensive track record as a Technical Team Lead and Founder managing complex, end-to-end SDLC lifecycles, analyzing corporate or municipal tender specifications, structuring database models, and driving technical execution roadmaps.
-* **Specialized Implementations:** Deep domain experience in hardware-level SDK/API integration for biometric devices (fingerprint scanners, smart cards, facial recognition) alongside custom camera-based workflows and workflow automation.
+Proven experience leading cross-functional development teams, analyzing corporate or enterprise tender specifications, structuring database models, and driving technical execution roadmaps. 
 
----
+Skilled in seamlessly blending deep software engineering practices with data-driven digital marketing architectures to create secure, user-centric products that significantly accelerate brand performance and business growth.
 
-## 🛠️ Technical Ecosystem
+Currently open to full-time opportunities in Software Engineering, Mobile Architecture, and Technical Leadership roles.
 
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Frontend Frameworks** | Vue.js (Vuex / Vuetify) • Next.js • React.js • JavaScript • Tailwind CSS • Bootstrap |
-| **Mobile Architecture** | Flutter • Android Studio (Java) • React Native • PWA • Ionic • Cordova |
-| **Backend & APIs** | Node.js • PHP • .NET Core • RESTful APIs • Evolution API • Workflow Automation (n8n) |
-| **Databases & Cloud** | PostgreSQL • Supabase • MySQLi • MongoDB • Firebase • SQLite • Realm |
-| **Design & Product** | Figma • Adobe Photoshop • Canva • System Architecture Design |
-| **Growth & Analytics** | SEO Engineering • SEM • Google Ads • Social Media Marketing • Data Analytics |
+# Backend & Frameworks
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,php,dotnet" />
+</p>
 
-## 💼 Core Enterprise Projects
-
-| Project | Role / Stack | Impact & Description |
-| :--- | :--- | :--- |
-| **EcAccounts** *(Almarai HRMS)* | **Team Leader & Mobile Architect** <br> `Vue.js` `C#.NET` `SQL Server` `PWA` | Integrated HR Management and Enterprise Accounting system designed for Almarai Saudi. Optimized core transactional handling, offline syncing via SQLite, and real-time push engines. |
-| **Easy Stock Taker** | **Technical Team Lead** <br> `Android Studio` `Java` `Firebase` `Excel Engine` | Localized inventory engine capable of camera-based high-speed barcode scanning. Built a proprietary schema allowing disconnected offline logging with localized multi-device automated merging. |
-| **Demurrage Live Feed** | **Mobile Developer** <br> `Android` `Java` `Firebase` `Realtime DB` | Specialized logistics application enabling warehouse personnel to seamlessly document transit damages, track loading delays, and capture instantly synchronized operational evidence. |
-| **GTS Trainer App** | **Web & Mobile Developer** <br> `Flutter` `PHP` `MySQLi` `FCM` | Mobile portal built for Global Training Services (MOM/BCA Approved Center, Singapore), bridging complex administrator web-flows with real-time field operations. |
-| **TrackGold.online** | **Founder & Architect** <br> `Next.js` `Supabase` `PostgreSQL` | A real-time market analytics platform designed to monitor, track, and provide predictive analysis on regional and international gold pricing structures. |
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![.NET Core](https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 ---
 
-## 📈 Professional Experience
+# Frontend
 
-#### **Software Development Manager / Founder**  
-**Ads & Codes Innovations LLP** | *Palakkad, Kerala*  
-* Direct end-to-end software delivery pipelines, technical blueprints, and secure cloud platform integrations for multi-tier client architectures.
-* Architect and scale proprietary internal SaaS initiatives including **TrackGold.online** and **BuildFlow Home** (an AI-driven architectural rendering and floor plan asset generator).
+<p>
+  <img src="https://skillicons.dev/icons?i=vue,nextjs,react,ts,tailwind,bootstrap" />
+</p>
 
-#### **Mobile & Web Developer**  
-**iClick Media** | *Singapore*  
-* Designed and optimized responsive high-conversion frameworks, automated web software systems, and localized apps.
-* Guaranteed strict WCAG accessibility protocols, performance enhancements (image/asset optimization, minimal paint delays), and cross-browser visual fidelity.
-
-#### **Team Leader / Senior Mobile App & Vue.js Developer**  
-**Linkway Software Solutions** | *India & Oman*  
-* Managed cross-functional development teams; structured sprint tasks, set milestone targets, and conducted architectural code reviews.
-* Conducted system analysis on massive corporate tender proposals to engineer comprehensive technical architectures and software execution roadmaps.
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=white)
 
 ---
 
-## 🎓 Education & Credentials
+# Mobile Architecture
 
-* **Bachelor of Computer Applications (BCA)** – SR University
-* **Bachelor of Arts in English (BA)** – Bharathiar University
-* **Advanced Diploma in Software Engineering** – AITMS Trivandrum
-* **Diploma in Android Technology** – ARMS Trivandrum
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,androidstudio" />
+</p>
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Android Java](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge)
+
+---
+
+# Databases, Cloud & Automation
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,mongodb,firebase" />
+</p>
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![n8n Automation](https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge)
 
 ---
 
-## 🌐 Languages & Communication
+# APIs, Security & Hardware Integrations
 
-* **English** (Professional) • **Malayalam** (Native) • **Tamil** (Fluent) • **Hindi** (Conversational)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
+![Biometric SDK Integration](https://img.shields.io/badge/Biometric_SDK-Fingerprint_•_Face_•_Card-blueviolet?style=for-the-badge)
+![Evolution API](https://img.shields.io/badge/Evolution_API-Uptime_•_Notifications-green?style=for-the-badge)
+![FCM Push Notifications](https://img.shields.io/badge/FCM_Push-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 ---
+
+# Growth Marketing & Workspace Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,photoshop,git,github,jira" />
+</p>
+
+![SEO Engineering](https://img.shields.io/badge/SEO_Engineering-Search_Optimization-orange?style=for-the-badge)
+![Google Ads / SEM](https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white)
+![Social Media Marketing](https://img.shields.io/badge/SMM-Analytics-E1306C?style=for-the-badge)
+
+---
+
 <p align="center">
   <strong>Building Scalable Architectures | Driving Enterprise Growth | Innovating Code</strong>
 </p>
