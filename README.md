@@ -1,17 +1,7 @@
 <h1 align="center">Ashik Sam A</h1>
 <h3 align="center">Software Development Manager | Full-Stack & Mobile Architect | Digital Strategist</h3>
 
-<p align="center">
-  <a href="https://www.ashiksam.com">
-    <img src="https://img.shields.io/badge/Website-ashiksam.com-0066cc?style=flat-square&logo=google-chrome&logoColor=white"/>
-  </a>
-  <a href="mailto:ashiksam123@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="tel:+919074071153">
-    <img src="https://img.shields.io/badge/Phone-Build_Inquiry-4CAF50?style=flat-square&logo=whatsapp&logoColor=white"/>
-  </a>
-</p>
+
 
 <p align="center">
   <strong>📍 Palakkad, Kerala, India</strong>
